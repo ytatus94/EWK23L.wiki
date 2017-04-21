@@ -13,6 +13,7 @@ Welcome to the EWK 2/3L wiki!
   - mc15_13TeV.370621.MGPy8EG_A14N23LO_NUHM2_m12_600_weak.merge.DAOD_SUSY2.e4209_a766_a821_r7676_p2879
   - mc15_13TeV.370622.MGPy8EG_A14N23LO_NUHM2_m12_700_weak.merge.DAOD_SUSY2.e4209_a766_a821_r7676_p2879
   - mc15_13TeV.370623.MGPy8EG_A14N23LO_NUHM2_m12_800_weak.merge.DAOD_SUSY2.e4209_a766_a821_r7676_p2879
+* The (cross section)[https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/trunk/data/mc15_13TeV/NUHM2_Weak.txt] of NUHM2 EWK interaction.
 * For limit setting the EWK 2/3L group has a common ntuple format:
 [https://svnweb.cern.ch/trac/atlasphys-susy/browser/Physics/SUSY/Analyses/WeakProduction/HistFitterTree/trunk](https://svnweb.cern.ch/trac/atlasphys-susy/browser/Physics/SUSY/Analyses/WeakProduction/HistFitterTree/trunk)
 * For HistFitter the EWK 2/3L group also has a common config in the limit setting package:
