@@ -13,3 +13,9 @@ Welcome to the EWK 2/3L wiki!
   - mc15_13TeV.370621.MGPy8EG_A14N23LO_NUHM2_m12_600_weak.merge.DAOD_SUSY2.e4209_a766_a821_r7676_p2879
   - mc15_13TeV.370622.MGPy8EG_A14N23LO_NUHM2_m12_700_weak.merge.DAOD_SUSY2.e4209_a766_a821_r7676_p2879
   - mc15_13TeV.370623.MGPy8EG_A14N23LO_NUHM2_m12_800_weak.merge.DAOD_SUSY2.e4209_a766_a821_r7676_p2879
+* For limit setting the EWK 2/3L group has a common ntuple format:
+[https://svnweb.cern.ch/trac/atlasphys-susy/browser/Physics/SUSY/Analyses/WeakProduction/HistFitterTree/trunk](https://svnweb.cern.ch/trac/atlasphys-susy/browser/Physics/SUSY/Analyses/WeakProduction/HistFitterTree/trunk)
+* For HistFitter the EWK 2/3L group also has a common config in the limit setting package:
+[https://svnweb.cern.ch/trac/atlasphys-susy/browser/Physics/SUSY/Analyses/WeakProduction/Limits/trunk/13TeV/2L](https://svnweb.cern.ch/trac/atlasphys-susy/browser/Physics/SUSY/Analyses/WeakProduction/Limits/trunk/13TeV/2L)
+(Look under ConfigFiles/*Moriond.py,
+though if I understand correctly the 3L part is not completely up to date on svn.)
