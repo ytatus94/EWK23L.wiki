@@ -19,7 +19,7 @@ Welcome to the EWK 2/3L wiki!
 [https://svnweb.cern.ch/trac/atlasphys-susy/browser/Physics/SUSY/Analyses/WeakProduction/Limits/trunk/13TeV/2L](https://svnweb.cern.ch/trac/atlasphys-susy/browser/Physics/SUSY/Analyses/WeakProduction/Limits/trunk/13TeV/2L)
 (Look under ConfigFiles/*Moriond.py,
 though if I understand correctly the 3L part is not completely up to date on svn.)
-*  Background samples taken from the HistFitter config file as
-bgdFiles.append("/usera/sarahw/testareas/PostPHD/TwoLepHFProcessingMoriond2017/HFT_Central_110217.root”)
-dataFiles.append("/usera/sarahw/testareas/PostPHD/TwoLepHFProcessingMoriond2017/Data_CENTRAL_no2L2J.root")
-fakeFiles.append("/r03/atlas/sarahw/HFInputsMoriond2017/central_Egamma_2L.root")
+* Background samples taken from the HistFitter config file as
+  - bgdFiles.append("/usera/sarahw/testareas/PostPHD/TwoLepHFProcessingMoriond2017/HFT_Central_110217.root”)
+  - dataFiles.append("/usera/sarahw/testareas/PostPHD/TwoLepHFProcessingMoriond2017/Data_CENTRAL_no2L2J.root")
+  - fakeFiles.append("/r03/atlas/sarahw/HFInputsMoriond2017/central_Egamma_2L.root")
